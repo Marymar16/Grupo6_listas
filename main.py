@@ -77,3 +77,4 @@ def main():
             case _:
                 print("invalido")
         
+main()
